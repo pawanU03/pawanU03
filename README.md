@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Pawan 👋
 
-<!--
-**pawanU03/pawanU03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An aspiring Data Analyst/Scientist with a strong foundation in data analysis and visualization.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, SQL (PostgreSQL, SQLite3)
+- Power BI, Tableau, Microsoft Excel & Office tools
+- Git & GitHub
+- NumPy, Pandas
+- Statistical Analysis, Regression Analysis
+- Data Visualization: Matplotlib, Seaborn
+
+## About Me
+
+- Passionate about extracting insights from data and solving real-world problems.
+- Focused on continuous learning and professional growth in the field of Data Science.
+
+<!-- Projects, certifications, and links will be updated soon. -->
