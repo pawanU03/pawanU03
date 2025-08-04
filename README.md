@@ -4,7 +4,7 @@ An aspiring Data Analyst/Scientist with a strong foundation in data analysis and
 
 ## Skills
 
-- Python, SQL (PostgreSQL, SQLite3)
+- Python, SQL (PostgreSQL, SQLite3, MySQL)
 - Power BI, Tableau, Microsoft Excel & Office tools
 - Git & GitHub
 - NumPy, Pandas
